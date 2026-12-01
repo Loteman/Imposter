@@ -3,23 +3,66 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
-<title>המתחזה 🕵️</title>
-<meta name="description" content="המתחזה: משחק חברה בעברית לטלפון אחד. כולם מקבלים מילה סודית חוץ מהמתחזה. מי יצליח לחשוף אותו ומי יצליח להתחזות? בלי הורדה ובלי הרשמה.">
+<title>המתחזה 🕵️ משחק חברה בחינם בטלפון אחד</title>
+<meta name="description" content="המתחזה: משחק חברה בעברית ל-3 עד 10 שחקנים על טלפון אחד. כולם מקבלים מילה סודית חוץ מהמתחזה. מי יחשוף אותו? חינם, בלי הורדה והרשמה.">
 <link rel="canonical" href="https://imposter.loteman.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Loteman Games">
 <meta property="og:title" content="המתחזה | Loteman Games">
-<meta property="og:description" content="המתחזה: משחק חברה בעברית לטלפון אחד. כולם מקבלים מילה סודית חוץ מהמתחזה. מי יצליח לחשוף אותו ומי יצליח להתחזות? בלי הורדה ובלי הרשמה.">
+<meta property="og:description" content="המתחזה: משחק חברה בעברית ל-3 עד 10 שחקנים על טלפון אחד. כולם מקבלים מילה סודית חוץ מהמתחזה. מי יחשוף אותו? חינם, בלי הורדה והרשמה.">
 <meta property="og:url" content="https://imposter.loteman.com/">
-<meta property="og:image" content="https://loteman.com/og-image.png">
+<meta property="og:image" content="https://imposter.loteman.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Loteman Games - משחקים וכלים">
+<meta property="og:image:alt" content="המתחזה: משחק חברה בטלפון אחד">
 <meta property="og:locale" content="he_IL">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕵️</text></svg>">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js" async></script>
 <link rel="stylesheet" href="css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": [
+    "VideoGame",
+    "WebApplication"
+  ],
+  "name": "המתחזה",
+  "url": "https://imposter.loteman.com/",
+  "description": "המתחזה: משחק חברה בעברית ל-3 עד 10 שחקנים על טלפון אחד. כולם מקבלים מילה סודית חוץ מהמתחזה. מי יחשוף אותו? חינם, בלי הורדה והרשמה.",
+  "inLanguage": "he",
+  "image": "https://loteman.com/assets/screenshots/games/imposter.webp",
+  "applicationCategory": "GameApplication",
+  "operatingSystem": "Any",
+  "gamePlatform": "Web browser",
+  "playMode": "https://schema.org/MultiPlayer",
+  "numberOfPlayers": {
+    "@type": "QuantitativeValue",
+    "minValue": 3,
+    "maxValue": 10
+  },
+  "isAccessibleForFree": true,
+  "offers": {
+    "@type": "Offer",
+    "price": 0,
+    "priceCurrency": "ILS"
+  },
+  "author": {
+    "@type": "Organization",
+    "name": "Loteman Games",
+    "url": "https://loteman.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Loteman Games",
+    "url": "https://loteman.com/"
+  },
+  "subjectOf": {
+    "@type": "WebPage",
+    "url": "https://loteman.com/games/imposter"
+  }
+}
+</script>
 </head>
 <body>
 
@@ -41,7 +84,56 @@
       <iconify-icon icon="mdi:information-outline"></iconify-icon> אודות
     </button>
   </div>
-  <div id="info-content"></div>
+  <div id="info-content">
+    <div id="info-rules">
+      <h2 class="sr-only">איך משחקים: המתחזה</h2>
+      <div class="rules-section">
+        <h3><iconify-icon icon="mdi:cellphone-arrow-down-variant"></iconify-icon> Pass &amp; Play</h3>
+        <p>משחק מסיבה לקבוצה אחת עם טלפון אחד. כל שחקן רואה בסתר את תפקידו.</p>
+      </div>
+      <div class="rules-section">
+        <h3><iconify-icon icon="mdi:spy"></iconify-icon> הגדרות</h3>
+        <p>מרבית השחקנים הם <strong style="color:var(--green)">אזרחים</strong> שיודעים את המילה הסודית. מי שלא יודע אותה הוא <strong style="color:var(--red)">המתחזה</strong>! ברירת המחדל היא מתחזה אחד.</p>
+      </div>
+      <div class="rules-section">
+        <h3><iconify-icon icon="mdi:play-circle-outline"></iconify-icon> מהלך המשחק</h3>
+        <div class="rules-item">
+          <span class="ri-icon"><iconify-icon icon="mdi:numeric-1-circle-outline"></iconify-icon></span> <span class="ri-text">כל שחקן מקבל בסתר את תפקידו — <strong>אזרח</strong> (רואה את המילה) או <strong>מתחזה</strong>.</span>
+        </div>
+        <div class="rules-item">
+          <span class="ri-icon"><iconify-icon icon="mdi:numeric-2-circle-outline"></iconify-icon></span> <span class="ri-text">כל שחקן אומר בתורו <strong>מילה אחת בלבד</strong> הקשורה למילה הסודית — המתחזה צריך להמציא!</span>
+        </div>
+        <div class="rules-item">
+          <span class="ri-icon"><iconify-icon icon="mdi:vote-outline"></iconify-icon></span> <span class="ri-text">לאחר שכולם דיברו, <strong>מצביעים</strong> יחד מי לדעתם המתחזה.</span>
+        </div>
+      </div>
+      <div class="rules-section">
+        <h3><iconify-icon icon="mdi:trophy-outline"></iconify-icon> תנאי ניצחון</h3>
+        <div class="rules-item">
+          <span class="ri-icon"><iconify-icon icon="mdi:check-circle-outline" style="color:var(--green)"></iconify-icon></span> <span class="ri-text"><strong>אזרחים מנצחים:</strong> הצביעו על המתחזה — והוא לא הצליח לנחש את המילה הסודית.</span>
+        </div>
+        <div class="rules-item">
+          <span class="ri-icon"><iconify-icon icon="mdi:close-circle-outline" style="color:var(--red)"></iconify-icon></span> <span class="ri-text"><strong>המתחזה מנצח:</strong> הצביעו על אזרח תמים — <em>או</em> שהמתחזה נתפס אך ניחש נכון!</span>
+        </div>
+      </div>
+      <div class="rules-section faq">
+        <h3><iconify-icon icon="mdi:frequently-asked-questions"></iconify-icon> שאלות נפוצות</h3>
+        <p><strong>כמה שחקנים צריך?</strong><br>מ-3 עד 10 שחקנים, עם טלפון אחד.</p>
+        <p><strong>אילו קטגוריות יש?</strong><br>חיות, מאכלים, חפצים בבית, מדינות, מקצועות, ספורט, טבע, וסרטים וטלוויזיה, עם 100 מילים בכל קטגוריה. אפשר גם לבחור קטגוריה אקראית.</p>
+        <p><strong>אפשר לשחק עם יותר ממתחזה אחד?</strong><br>כן. ברירת המחדל היא מתחזה אחד, ובהגדרות הנוספות אפשר להוסיף. שם קובעים גם אם המתחזה רואה את הקטגוריה כרמז, ואם מותר לו לפתוח את הדיון.</p>
+        <p><strong>מה קורה כשתופסים את המתחזה?</strong><br>יש לו הזדמנות אחרונה: לבחור את המילה הסודית מתוך ארבע אפשרויות מאותה קטגוריה. אם בחר נכון, ניצח.</p>
+        <p><strong>צריך להוריד אפליקציה או להירשם?</strong><br>לא. המשחק רץ בדפדפן, בחינם, בלי הורדה ובלי הרשמה.</p>
+      </div>
+      <a class="about-link" href="https://loteman.com/games/imposter" target="_blank" rel="noopener">
+        <div>
+          <div class="about-link-label"><iconify-icon icon="mdi:book-open-outline"></iconify-icon> המדריך המלא</div>
+          <div class="about-link-sub">דוגמה וטיפים באתר Loteman Games</div>
+        </div>
+        <iconify-icon icon="mdi:open-in-new" style="font-size:1rem;color:var(--text-dim)"></iconify-icon>
+      </a>
+    </div>
+    <div id="info-about" hidden></div>
+  </div>
 </div>
 
 <!-- Icon-only help button for the home screen (no header bar there) -->
@@ -53,7 +145,7 @@
 <!-- ===== SCREEN 0: LANDING ===== -->
 <div id="screen-home" class="screen active">
   <div class="landing-logo">
-    <div class="logo-text">המתחזה</div>
+    <h1 class="logo-text">המתחזה</h1>
     <div class="logo-sub">הסוד · השקר · הניצחון</div>
   </div>
 

@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Content guide: https://imposter.loteman.com/llms.txt  Markdown map: https://imposter.loteman.com/sitemap.md -->
   <url>
     <loc>https://imposter.loteman.com/</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://imposter.loteman.com/privacy</loc>

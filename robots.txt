@@ -1,3 +1,5 @@
+# Content guide for language models: https://imposter.loteman.com/llms.txt
+# Markdown content map: https://imposter.loteman.com/sitemap.md
 User-agent: *
 Allow: /
 

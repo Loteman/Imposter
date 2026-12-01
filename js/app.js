@@ -620,41 +620,6 @@ function vibrate(p) { try { navigator.vibrate && navigator.vibrate(p); } catch(e
 
 // ============================= INFO SHEET =============================
 const INFO_CONTENT = {
-  rules: `
-    <div class="rules-section">
-      <h3><iconify-icon icon="mdi:cellphone-arrow-down-variant"></iconify-icon> Pass &amp; Play</h3>
-      <p>משחק מסיבה לקבוצה אחת עם טלפון אחד. כל שחקן רואה בסתר את תפקידו.</p>
-    </div>
-    <div class="rules-section">
-      <h3><iconify-icon icon="mdi:spy"></iconify-icon> הגדרות</h3>
-      <p>מרבית השחקנים הם <strong style="color:var(--green)">אזרחים</strong> שיודעים את המילה הסודית. שחקן אחד בלבד הוא <strong style="color:var(--red)">המתחזה</strong> — הוא לא יודע!</p>
-    </div>
-    <div class="rules-section">
-      <h3><iconify-icon icon="mdi:play-circle-outline"></iconify-icon> מהלך המשחק</h3>
-      <div class="rules-item">
-        <span class="ri-icon"><iconify-icon icon="mdi:numeric-1-circle-outline"></iconify-icon></span>
-        <span class="ri-text">כל שחקן מקבל בסתר את תפקידו — <strong>אזרח</strong> (רואה את המילה) או <strong>מתחזה</strong>.</span>
-      </div>
-      <div class="rules-item">
-        <span class="ri-icon"><iconify-icon icon="mdi:numeric-2-circle-outline"></iconify-icon></span>
-        <span class="ri-text">כל שחקן אומר בתורו <strong>מילה אחת בלבד</strong> הקשורה למילה הסודית — המתחזה צריך להמציא!</span>
-      </div>
-      <div class="rules-item">
-        <span class="ri-icon"><iconify-icon icon="mdi:vote-outline"></iconify-icon></span>
-        <span class="ri-text">לאחר שכולם דיברו, <strong>מצביעים</strong> יחד מי לדעתם המתחזה.</span>
-      </div>
-    </div>
-    <div class="rules-section">
-      <h3><iconify-icon icon="mdi:trophy-outline"></iconify-icon> תנאי ניצחון</h3>
-      <div class="rules-item">
-        <span class="ri-icon"><iconify-icon icon="mdi:check-circle-outline" style="color:var(--green)"></iconify-icon></span>
-        <span class="ri-text"><strong>אזרחים מנצחים:</strong> הצביעו על המתחזה — והוא לא הצליח לנחש את המילה הסודית.</span>
-      </div>
-      <div class="rules-item">
-        <span class="ri-icon"><iconify-icon icon="mdi:close-circle-outline" style="color:var(--red)"></iconify-icon></span>
-        <span class="ri-text"><strong>המתחזה מנצח:</strong> הצביעו על אזרח תמים — <em>או</em> שהמתחזה נתפס אך ניחש נכון!</span>
-      </div>
-    </div>`,
   about: `
     <div class="rules-section">
       <h3><iconify-icon icon="mdi:star-outline"></iconify-icon> משחקים נבחרים</h3>
@@ -713,7 +678,10 @@ function openInfo(type) {
   _infoTab = type || 'rules';
   document.getElementById('tab-rules').classList.toggle('active', _infoTab === 'rules');
   document.getElementById('tab-about').classList.toggle('active', _infoTab === 'about');
-  document.getElementById('info-content').innerHTML = INFO_CONTENT[_infoTab];
+  document.getElementById('info-rules').hidden = _infoTab !== 'rules';
+  const about = document.getElementById('info-about');
+  about.hidden = _infoTab !== 'about';
+  about.innerHTML = INFO_CONTENT.about;
   if (!document.getElementById('info-sheet').classList.contains('open')) {
     document.getElementById('info-backdrop').classList.add('open');
     document.getElementById('info-sheet').classList.add('open');
